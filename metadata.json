@@ -1,0 +1,5 @@
+{
+  "name": "Serial Mapper Pro",
+  "description": "Automatically map serial numbers from date-wise Excel files to master PDF data rows with AI-powered column detection and validation.",
+  "requestFramePermissions": []
+}
